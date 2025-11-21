@@ -1,0 +1,59 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+<main>
+    <h1>Tony Jeffries Boxing Breakdown</h1>
+    <p>Boxing is more than just throwing punches — it's a disciplined craft built on conditioning, technique, and mental focus. For me, it's a way to stay grounded, push my limits, and stay focused — just like coding. Both require patience, repetition, and a strong foundation. In this compilation, I’ve gathered videos that break down the fundamentals of boxing, from footwork to form, to help beginners build confidence and skill inside and outside the ring.</p>
+ <section>
+    <h2>How to Start Boxing – Tony Jeffries</h2>
+    <p>This video by Olympic boxer Tony Jeffries is a perfect intro for anyone curious about boxing. He explains how to get started, whether you're training at home or looking to compete. I chose this video because Tony makes boxing accessible for beginners and emphasizes building a strong foundation — something I value in both boxing and coding.</p>
+  <iframe 
+  width="560" 
+  height="315" 
+  src="https://www.youtube.com/embed/lFRmkDtJyjQ?start=89"       
+  title="How to Start Boxing (Must Watch) by Tony Jeffries"              
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+ </section>
+    <section>
+  <h2>Mastering Balance and Footwork – Tony Jeffries</h2>
+  <p>This video by Tony Jeffries focuses on one of the most important fundamentals in boxing: balance and footwork. He breaks down how staying grounded improves punching power, defense, and movement. I included this video because it teaches how to control your body in the ring — a skill that builds confidence and precision, just like writing clean code.</p>
+  <iframe 
+  width="560" 
+  height="315" 
+  src="https://www.youtube.com/embed/M1i4cuENWJg"   
+  title="Improve Your Boxing Skills by Mastering Balance and Footwork by Tony Jeffries" 
+  frameborder="0" 
+  allowfullscreen>
+  </iframe>
+</section>
+   <section>
+  <h2>Master the 5 Essential Boxing Punches with Tony Jeffries</h2>
+  <p>In this final video, Tony Jeffries breaks down the core punches every boxer must know — from jabs to uppercuts — and explains how to throw them with power, precision, and purpose.</p>
+  <iframe 
+    width="560" 
+    height="315" 
+    src="https://www.youtube.com/embed/n-PBmzmeXSI?start=106" 
+    title="The Basic Boxing Punches Explained | How & Why" 
+    frameborder="0" 
+    allowfullscreen>
+  </iframe>
+</section>
+
+
+    </main>
+</body>
+
+</html>
+
+** end of index.html **
+
